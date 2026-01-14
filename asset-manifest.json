@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/AppTareas/static/css/main.5dad14da.css",
+    "main.js": "/AppTareas/static/js/main.a458791c.js",
+    "index.html": "/AppTareas/index.html",
+    "static/media/delete.svg": "/AppTareas/static/media/delete.7018c4465589031bd51c8efbe21df9ca.svg",
+    "static/media/check.svg": "/AppTareas/static/media/check.e9a948bba52a34123d2ed7aeda0ea495.svg",
+    "main.5dad14da.css.map": "/AppTareas/static/css/main.5dad14da.css.map",
+    "main.a458791c.js.map": "/AppTareas/static/js/main.a458791c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5dad14da.css",
+    "static/js/main.a458791c.js"
+  ]
+}
