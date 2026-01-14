@@ -4,7 +4,7 @@ import { TodoContext } from "../TodoContext";
 function TodoSearch() {
     const {
         searchValue,
-        setsearchValue,
+        setSearchValue,
     } = React.useContext(TodoContext)
 
     return (
@@ -16,7 +16,7 @@ function TodoSearch() {
                     placeholder="Buscar tareas…"
                     value={searchValue}
                     onChange={(event) => {
-                        setsearchValue(event.target.value);
+                        setSearchValue(event.target.value);
                     }}
                 />
                 <label htmlFor="buscar" className="visually-hidden">Buscar tareas</label>
