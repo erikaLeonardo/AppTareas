@@ -1,0 +1,86 @@
+/* Paleta base similar a tu app */
+:root {
+    --bg-main: #f4f5ff;
+    --accent-1: #7c6cf6;
+    --accent-2: #5dd6c2;
+    --accent-3: #9a7bff;
+    --text-main: #22243b;
+}
+
+/* Capa superior que cubre toda la pantalla */
+.loader-backdrop {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top, #ffffffcc 0, #f3f6ff 40%, #e7ebff 100%);
+    backdrop-filter: blur(6px);
+    z-index: 9999;
+}
+
+/* Tarjeta central */
+.loader-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem;
+    padding: 2.2rem 2.7rem;
+    border-radius: 1.7rem;
+    background: linear-gradient(135deg, #ffffff 0, #f5f7ff 60%, #edf5ff 100%);
+    box-shadow:
+        0 18px 45px rgba(78, 99, 255, 0.18),
+        0 0 0 1px rgba(255, 255, 255, 0.7);
+}
+
+/* Círculo animado tipo "orbe" */
+.loader-orb {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    position: relative;
+    background: conic-gradient(
+        from 0deg,
+        var(--accent-1),
+        var(--accent-2),
+        var(--accent-3),
+        var(--accent-1)
+    );
+    animation: spin 1.2s linear infinite, pulse 1.6s ease-in-out infinite;
+}
+
+/* Círculo interior para efecto de aro */
+.loader-orb::after {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border-radius: inherit;
+    background: radial-gradient(circle at 30% 30%, #ffffff, #eef2ff);
+}
+
+/* Texto de carga */
+.loader-text {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+/* Animaciones */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(124, 108, 246, 0.45);
+        transform: scale(1);
+    }
+    50% {
+        box-shadow: 0 0 0 12px rgba(124, 108, 246, 0);
+        transform: scale(1.05);
+    }
+}
